@@ -135,12 +135,12 @@ section{padding-block:clamp(3rem,8vw,5rem)}
 /* biggest supporters */
 .donors{border-top:3px solid var(--ink);padding-top:.8rem;display:grid;gap:.9rem}
 .donors .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.donor{display:grid;grid-template-columns:auto 1fr;gap:.2rem .8rem;align-items:baseline}
+.donor{display:grid;gap:.2rem}
 .donor .amt{font-family:var(--display);font-weight:900;font-size:1.5rem;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
 .donor .who{font-weight:700;color:var(--ink)}
 .donor .who a{color:var(--red);text-decoration:none;font-family:var(--mono);font-size:.8rem;font-weight:700}
 .donor .who a:hover{text-decoration:underline}
-.donor .why{grid-column:2;font-size:.95rem;color:var(--muted);margin:0}
+.donor .why{font-size:.95rem;color:var(--muted);margin:0}
 
 /* bet */
 .bet{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
@@ -305,16 +305,42 @@ footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem}
         </div>
         <p class="status" id="status"></p>
         <div class="donors">
-          <div class="k">Biggest supporters so far</div>
+          <div class="k">Some of our supporters</div>
           <div class="donor">
-            <span class="amt">$500</span>
             <span class="who">Adrian Gonzalez <a href="https://www.instagram.com/adrian_eltitan/" target="_blank" rel="noopener">@adrian_eltitan</a></span>
             <p class="why">Five-time All-Star, four Gold Gloves, and now the first man to back a 52-year-old who runs like he's carrying all four bases. Thank you, Adrian.</p>
           </div>
           <div class="donor">
-            <span class="amt">$500</span>
             <span class="who">Paul Bassat <a href="https://www.instagram.com/paulbassat/" target="_blank" rel="noopener">@paulbassat</a></span>
             <p class="why">Has backed some of Australia's best founders, and now backing a dad, past his prime with bad knees. Thank you, Paul.</p>
+          </div>
+          <div class="donor">
+            <span class="who">Richie Priester</span>
+            <p class="why">My own son, predicting I'll fuel up on Nathan's hot dogs instead of gels. He's not wrong.</p>
+          </div>
+          <div class="donor">
+            <span class="who">Michael Heine</span>
+            <p class="why">Worried he was the only one backing this bloke. You're not alone, Michael. Just early, but time to up your number!</p>
+          </div>
+          <div class="donor">
+            <span class="who">Andrew Tennenbaum</span>
+            <p class="why">Asked why everyone's so far ahead of me. Andrew, that's the race plan.</p>
+          </div>
+          <div class="donor">
+            <span class="who">John Goldsmith</span>
+            <p class="why">Called me an old man. Accurate. Thank you, John.</p>
+          </div>
+          <div class="donor">
+            <span class="who">Benjamin Kohn</span>
+            <p class="why">Happy to support, no jokes at my expense. A true gentleman. Thank you, Ben.</p>
+          </div>
+          <div class="donor">
+            <span class="who">Simon McNeil</span>
+            <p class="why">Said good luck, mate. I'll need every bit of it. Thank you, Simon.</p>
+          </div>
+          <div class="donor">
+            <span class="who">And one anonymous legend</span>
+            <p class="why">Who says I rock. I'll take it.</p>
           </div>
         </div>
       </div>
@@ -482,7 +508,7 @@ footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem}
 <script>
 (function(){
   // ===== Update these as the campaign moves =====
-  var RAISED = 1980;         // dollars raised so far (GoFundRaise, 25 Oct 2026)
+  var RAISED = 2080;         // dollars raised so far (GoFundRaise, 4 Nov 2026)
   var GOAL = 50000;
   // ==============================================
   var TOKYO = Date.UTC(2027,2,7,0,10,0);   // 9:10am JST
